@@ -35,7 +35,7 @@ public class QuickSort{
 
     public static void sort(int[] arr, int low, int high){
 
-        if(low < high){
+        if(low < high){ // if(low >= high ){ return; }
             int p = partition(arr, low, high);
 
             sort(arr, low, p - 1);

@@ -1,7 +1,7 @@
 public class SelectionSortUsingRecursion {
 
     public static void SelectionSort(int[] arr, int n, int i){
-        if(i >= n - 2)return;
+        if(i > n - 2)return;
 
         int min = i;
         for(int j = i; j <= n - 1; j++){

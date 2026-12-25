@@ -2,14 +2,16 @@
 // Space Complexity = O(n)
 // Theoretical worst-case HashSet: Time O(n²), Space O(n)
 
+// Tree set(Time Complexity) = O(n log n) because tree set uses red black tree algorithm;
+
 import java.util.Set;
-import java.util.HashSet;
+import java.util.TreeSet;
 
 public class BruteForce {
 
     public static int removeDuplicates(int[] arr) {
 
-        Set<Integer> set = new HashSet<>();
+        Set<Integer> set = new TreeSet<>();
 
         int index = 0;
 

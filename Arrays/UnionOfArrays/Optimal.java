@@ -28,25 +28,28 @@ public class Optimal{
             }
 
             else{
-                if(union.isEmpty() || union.get(union.size() - 1) != arr2[j])
-                union.add(arr1[i]);
-                    
-                i++;
-                j++;
+                if(union.isEmpty() || union.get(union.size() - 1) != arr2[j]){
+                  union.add(arr1[i]);
+                
+                 i++;
+                 j++;
+                }
             }
         }
 
         while(i < n){
-            if(union.isEmpty() || union.get(union.size() - 1) != arr1[i])
+            if(union.isEmpty() || union.get(union.size() - 1) != arr1[i]){
                 union.add(arr1[i]);
                 i++;
+            }
             
         }
 
-         while(j < m)
+        while(j < m){
             if(union.isEmpty() || union.get(union.size() - 1) != arr2[j]){
                 union.add(arr2[j]);
                 j++;
+            }
             
         }
 

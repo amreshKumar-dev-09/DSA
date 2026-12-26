@@ -3,10 +3,10 @@
 
 public class Better {
 
-     public static void findSecondHighest(int[] arr){
+    public static void findSecondHighest(int[] arr){
         int n = arr.length;
         int largest = arr[0];
-        int SecondL = -1;
+        int SecondL = Integer.MIN_VALUE;
 
         for(int i = 0; i < n; i++)
         {

@@ -13,7 +13,6 @@ public class BruteForce2 {
         int largest = arr[n - 1];
 
         return largest;
-
     }
     public static void main(String a[]){
         

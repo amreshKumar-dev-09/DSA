@@ -4,7 +4,7 @@
 public class ThirdLargest {
     public static void FindThirdLargest(int[] arr){
         int n = arr.length;
-        int Largest = arr[0];
+        int Largest = Integer.MIN_VALUE;
         int SecondLargest = Integer.MIN_VALUE;
         int ThirdLargest = Integer.MIN_VALUE;
 
@@ -16,7 +16,7 @@ public class ThirdLargest {
                 Largest = arr[i];
             }
 
-            else if(arr[i] < Largest && arr[i] >  SecondLargest){
+            else if(arr[i] != Largest && arr[i] >  SecondLargest){
                 ThirdLargest =  SecondLargest;
                 SecondLargest = arr[i];
             }
@@ -37,6 +37,6 @@ public class ThirdLargest {
     }
     
 }
- 
+
     
 

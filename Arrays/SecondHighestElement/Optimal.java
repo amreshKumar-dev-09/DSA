@@ -13,7 +13,7 @@ public class Optimal {
                 Slargest = largest;
                 largest = arr[i];
             }
-            else if(arr[i] < largest && arr[i] > Slargest){
+            else if(arr[i] != largest && arr[i] > Slargest){
                 Slargest = arr[i];
             }
         }

@@ -2,7 +2,7 @@
 // Space Complexity = O(n)
 
 public class Better{
-     public static void FindMissingNumber(int[] arr, int n){
+    public static void FindMissingNumber(int[] arr, int n){
         int hash[] = new int[n + 2];
 
         /*I use the number itself as the hash-array index. I mark existing elements as 1,
@@ -13,7 +13,7 @@ public class Better{
             hash[arr[i]] = 1;
         }
 
-        for(int i = 1; i <= n + 1; i++){
+        for(int i = 1; i <= n; i++){
             if(hash[i] == 0){
                 System.out.println("The missing element is: "+i);
                 break;

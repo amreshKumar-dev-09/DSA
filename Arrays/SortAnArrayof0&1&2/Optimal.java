@@ -21,9 +21,11 @@ public class Optimal{
                 low++;
                 mid++;
             }
+
             else if(arr[mid] == 1){
                 mid++;
             }
+            
             else{
                 int temp = arr[mid];
                 arr[mid] = arr[high];

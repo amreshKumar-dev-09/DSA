@@ -18,7 +18,7 @@ public class Better{
                 count0++;
             }
             else if(arr[i] == 1){
-                count1++;
+                count1++;  
             }
             else{
                 count2++;

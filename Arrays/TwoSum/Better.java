@@ -1,4 +1,4 @@
-// Time Complexity = O(n)
+// Time Complexity = O(n^2)
 // Space Complexity = O(n)
 
 import java.util.HashMap;
@@ -12,7 +12,7 @@ public class Better{
 
             if(!ans.containsKey(complement)){
              ans.put(arr[i], i);
-                 
+                
             }
 
             else{
@@ -30,8 +30,7 @@ public class Better{
             int complement = target - arr[i];
 
             if(!ans.containsKey(complement)){
-             ans.put(arr[i], i);
-                 
+                ans.put(arr[i], i);
             }
 
             else{

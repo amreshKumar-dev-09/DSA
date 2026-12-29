@@ -3,7 +3,7 @@
 
 public class Optimal{
     public static void main(String[] args) {
-        int[] arr = {0, 1, 2, 0, 1, 2, 1, 2, 0, 0, 1};
+        int[] arr = {0, 1, 1, 0, 1, 2, 1, 2, 0, 0, 0};
 
         sort(arr);
     }
@@ -25,7 +25,7 @@ public class Optimal{
             else if(arr[mid] == 1){
                 mid++;
             }
-            
+
             else{
                 int temp = arr[mid];
                 arr[mid] = arr[high];

@@ -1,8 +1,11 @@
+// Time Complexity = O(2n) == (n)
+// Space Complexity = O(n)
+
 import java.util.ArrayList;
 
 public class AlternateNumbers {
     public static void main(String[] args){
-        int[] arr = {3, 1, -2, -5, 2, -4};
+        int[] arr = {3, 1, -2, 5, 2, -4};
 
         rearrangeArrayElements(arr);
     }
@@ -40,7 +43,7 @@ public class AlternateNumbers {
                 arr[i*2 + 1] = negative.get(i);
             }
 
-            int index = negative.size() * 2;
+            int index = positive.size() * 2;
             for(int i = positive.size(); i < negative.size(); i++){
                 arr[index] = negative.get(i);
                 index++;
